@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,12 +9,17 @@
   <link rel="stylesheet" href="estilos.css">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
 </head>
+
 <body>
   <header class="cabecera">
     <nav class="navegacion" aria-label="Navegación principal">
-      <a class="marca" href="#inicio" aria-label="Ir al inicio"><img src="vl-logo.svg" alt="VL — Víctor Manuel Linares"></a>
+      <a class="marca" href="#inicio" aria-label="Ir al inicio"><img src="vl-logo.svg"
+          alt="VL — Víctor Manuel Linares"></a>
       <ul>
-        <li><a href="#sobre-mi">Sobre mí</a></li><li><a href="#formacion">Formación</a></li><li><a href="#proyectos">Proyectos</a></li><li><a class="boton-nav" href="#contacto">Contacto</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#formacion">Formación</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a class="boton-nav" href="#contacto">Contacto</a></li>
       </ul>
     </nav>
   </header>
@@ -22,36 +28,92 @@
       <p class="etiqueta">DESARROLLADOR WEB EN FORMACIÓN</p>
       <h1>Hola, soy <span>Víctor Linares.</span></h1>
       <p class="introduccion">Construyo experiencias web claras, cuidadas y centradas en las personas.</p>
-      <div class="acciones"><a class="boton boton-principal" href="#proyectos">Ver proyectos</a><a class="boton boton-secundario" href="#contacto">Contactar</a></div>
+      <div class="acciones"><a class="boton boton-principal" href="#proyectos">Ver proyectos</a><a
+          class="boton boton-secundario" href="#contacto">Contactar</a></div>
     </section>
     <section id="sobre-mi" class="seccion dos-columnas">
-      <div><p class="etiqueta">01 / SOBRE MÍ</p><h2>Tecnología, orden y atención al detalle.</h2></div>
-      <p>Nací en El Salvador y vivo en Barcelona. Antes de dedicarme a la tecnología fui Jefe de Sección de Presupuesto en la Alcaldía de San Salvador, donde coordiné durante un año la migración de toda la información financiera a una nueva plataforma nacional, trabajando junto al equipo de Informática. Esa experiencia me enseñó a trabajar con datos, procesos y personas. Hoy estudio Desarrollo de Aplicaciones Web y quiero crear soluciones digitales útiles, ordenadas y fáciles de usar. Hablo español nativo e inglés C2.</p>
+      <div>
+        <p class="etiqueta">01 / SOBRE MÍ</p>
+        <h2>Tecnología, orden y atención al detalle.</h2>
+      </div>
+      <p>Nací en El Salvador y vivo en Barcelona. Antes de dedicarme a la tecnología fui Jefe de Sección de Presupuesto
+        en la Alcaldía de San Salvador, donde coordiné durante un año la migración de toda la información financiera a
+        una nueva plataforma nacional, trabajando junto al equipo de Informática. Esa experiencia me enseñó a trabajar
+        con datos, procesos y personas. Hoy estudio Desarrollo de Aplicaciones Web y quiero crear soluciones digitales
+        útiles, ordenadas y fáciles de usar. Hablo español nativo e inglés C2.</p>
     </section>
     <section id="formacion" class="seccion">
-      <p class="etiqueta">02 / FORMACIÓN</p><h2>Aprendizaje continuo.</h2>
+      <p class="etiqueta">02 / FORMACIÓN</p>
+      <h2>Aprendizaje continuo.</h2>
       <div class="tarjetas-formacion">
-        <article class="tarjeta"><span>01</span><h3>FP DAW</h3><p>Jesuitas Clot / UOC</p><small>En curso</small></article>
-        <article class="tarjeta"><span>02</span><h3>Desarrollo web</h3><p>Platzi — HTML (finalizado) y CSS (en curso)</p><small>En progreso</small></article>
-        <article class="tarjeta"><span>03</span><h3>Licencia TCP</h3><p>Tripulante de Cabina</p><small>Formación complementaria</small></article>
+        <article class="tarjeta"><span>01</span>
+          <h3>FP DAW</h3>
+          <p>Jesuitas Clot / UOC</p><small>En curso</small>
+        </article>
+        <article class="tarjeta"><span>02</span>
+          <h3>Desarrollo web</h3>
+          <p>Platzi — HTML (finalizado) y CSS (en curso)</p><small>En progreso</small>
+        </article>
+        <article class="tarjeta"><span>03</span>
+          <h3>Licencia TCP</h3>
+          <p>Tripulante de Cabina</p><small>Formación complementaria</small>
+        </article>
       </div>
     </section>
     <section id="proyectos" class="seccion">
-      <p class="etiqueta">03 / PROYECTOS</p><h2>Primeros pasos, grandes ganas.</h2>
-      <article class="proyecto-destacado"><div><p class="numero-proyecto">01</p><h3>Mi portafolio personal</h3><p>Este sitio: mi primer proyecto web, creado para presentar mi perfil, formación y próximos trabajos.</p><ul class="tecnologias"><li>HTML</li><li>CSS</li><li>Responsive</li></ul></div><p class="estado">PUBLICADO</p><p><a href="https://github.com/victorlinares2689/portfolio-victor-linares" target="_blank" rel="noopener">Ver código →</a></p></article>
-        <article class="proyecto-destacado">
-    <div>
-      <p class="numero-proyecto">02</p><h3>Sitio web para iglesia local</h3><p>Diseño y maquetación de un sitio web para una iglesia en San Salvador. Incluye secciones de inicio, quiénes somos, reuniones, ministerios, ubicación y contacto.</p>
-      <ul class="tecnologias">
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-        <li>Accesibilidad</li>
-      </ul>
-    </div>
-    <p class="estado">EN DESARROLLO</p>
-    <p><a href="https://victorlinares2689.github.io/iglesia-de-cristo-ssc/" target="_blank" rel="noopener">Ver demo →</a> · <a href="https://github.com/victorlinares2689/iglesia-de-cristo-ssc" target="_blank" rel="noopener">Ver código →</a></p>
-  </article>  
+      <p class="etiqueta">03 / PROYECTOS</p>
+      <h2>Primeros pasos, grandes ganas.</h2>
+      <article class="proyecto-destacado">
+        <div>
+          <p class="numero-proyecto">01</p>
+          <h3>Mi portafolio personal</h3>
+          <p>Este sitio: mi primer proyecto web, creado para presentar mi perfil, formación y próximos trabajos.</p>
+          <ul class="tecnologias">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Responsive</li>
+          </ul>
+        </div>
+        <p class="estado">PUBLICADO</p>
+        <p><a href="https://github.com/victorlinares2689/portfolio-victor-linares" target="_blank" rel="noopener">Ver
+            código →</a></p>
+      </article>
+      <article class="proyecto-destacado">
+        <div>
+          <p class="numero-proyecto">02</p>
+          <h3>Sitio web para iglesia local</h3>
+          <p>Diseño y maquetación de un sitio web para una iglesia en San Salvador. Incluye secciones de inicio, quiénes
+            somos, reuniones, ministerios, ubicación y contacto.</p>
+          <ul class="tecnologias">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Accesibilidad</li>
+          </ul>
+        </div>
+        <p class="estado">EN DESARROLLO</p>
+        <p><a href="https://victorlinares2689.github.io/iglesia-de-cristo-ssc/" target="_blank" rel="noopener">Ver demo
+            →</a> · <a href="https://github.com/victorlinares2689/iglesia-de-cristo-ssc" target="_blank"
+            rel="noopener">Ver código →</a></p>
+      </article>
+      <article class="proyecto-destacado">
+        <div>
+          <p class="numero-proyecto">03</p>
+          <h3>MiniDesk: Gestor de incidencias IT</h3>
+          <p>Mini sistema de tickets de soporte técnico. Permite registrar incidencias con categorías y prioridad. Lo
+            construyo paso a paso con HTML, CSS y JavaScript puro, sin frameworks.</p>
+          <ul class="tecnologias">
+            <li>HTML</li>
+            <li>CSS Grid</li>
+            <li>JavaScript</li>
+            <li>Responsive</li>
+          </ul>
+        </div>
+        <p class="estado">EN DESARROLLO</p>
+        <p><a href="https://victorlinares2689.github.io/MiniDesk/" target="_blank" rel="noopener">Ver demo
+            →</a> · <a href="https://github.com/victorlinares2689/MiniDesk" target="_blank" rel="noopener">Ver código
+            →</a></p>
+      </article>
     </section>
     <section id="contacto" class="contacto">
       <p class="etiqueta">04 / CONTACTO</p>
@@ -60,11 +122,16 @@
       <a class="correo" href="mailto:victor.linares2689@gmail.com">victor.linares2689@gmail.com</a>
       <div class="acciones">
         <a class="boton boton-principal" href="cv-victor-linares.pdf" download>Descargar CV</a>
-        <a class="boton boton-secundario" href="https://www.linkedin.com/in/victorlinareslara/" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="boton boton-secundario" href="https://github.com/victorlinares2689" target="_blank" rel="noopener">GitHub</a>
+        <a class="boton boton-secundario" href="https://www.linkedin.com/in/victorlinareslara/" target="_blank"
+          rel="noopener">LinkedIn</a>
+        <a class="boton boton-secundario" href="https://github.com/victorlinares2689" target="_blank"
+          rel="noopener">GitHub</a>
       </div>
     </section>
   </main>
-  <footer><p>© 2026 Víctor Manuel Linares</p><a href="#inicio">Volver arriba ↑</a></footer>
+  <footer>
+    <p>© 2026 Víctor Manuel Linares</p><a href="#inicio">Volver arriba ↑</a>
+  </footer>
 </body>
+
 </html>
